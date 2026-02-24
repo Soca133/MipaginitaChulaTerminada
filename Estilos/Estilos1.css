@@ -1,0 +1,284 @@
+﻿body { 
+background: #D4E4F7;
+margin: 0;
+font-family: Tahoma,Palatino;
+}
+
+
+.contenedor {width: 1300px; 
+background:#FE2712;
+margin: 0 auto;
+display: flex;
+justify-content: center;
+align-items: center;
+ border-radius: 20px;
+ box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+ 
+
+}
+
+header {
+    background-image: url("Imagen/background.jpg"); 
+}
+header h1 {
+	text-align: center;
+	padding-top: 20px;
+	padding-bottom: 10px; 
+	width: 80%;
+	margin-left: auto; 
+	margin-right: auto; 
+	color: #F0F7D4;
+}
+img {
+  display: block;
+}
+nav ul { list-style-type: none; /*	Quitar los puntos de la lista */
+
+}
+nav ul li { 
+	float: left;
+	
+}
+nav ul li a { 
+	text-decoration: none;
+	background-color: #2E2FE3;
+	margin-right: 15px;
+	font-size: 25px;
+	 border-radius: 4px;
+	 color: #E4F1F6; 
+	 font-family: Arial, sans-serif;
+	 font-weight: 600;
+	 font-style: italic;
+	 padding: 7px;
+	
+
+}
+
+
+nav a:hover { background-color: #1414B8;
+padding: 10px;
+transition: background-color 0.3s;    
+
+}
+
+.Encabezado1 { 
+  display: flex;
+  align-items: center;   
+  gap: 20px; 
+   
+
+  justify-content: center;  
+  width: 1260px;  
+  height: 300px;
+ margin: 0 auto;
+ padding: 20px;  
+   box-shadow: 10px 10px 20px 0px rgba(0, 0, 0, 0.5);
+   float: left;
+   margin-top: 30px;
+    margin-left: 20px;
+	margin-right: 20px;
+	margin-bottom: 10px;
+    border-radius: 10px;
+	background-color:#97d0f2;
+
+
+}
+.Encabezado1 img { 
+	max-height: 400px;
+	max-width: 600px;
+
+box-shadow: 10px 10px 20px 0px rgba(0, 0, 0, 0.5);
+align: center; 
+border: 4px solid #3498db;
+
+
+}
+.Texto1 {
+	flex: 1; 
+	word-wrap: break-word;
+	overflow-wrap: break-word;
+
+padding: 5px;
+padding-right: 20px;
+padding-top: 0.05px;
+font-size: 10px;
+color: #515052;
+font-family: arial;
+ line-height: 0.7;
+ border-radius: 20px;
+ 
+
+}
+
+
+
+
+.Encabezado2 {
+	display: flex;
+  align-items: center;   
+  gap: 20px;    
+
+
+  justify-content: left;  
+  width: 1260px;  
+  height: 300px;
+ margin: 0 auto;
+ padding: 20px;  
+   box-shadow: 10px 10px 20px 0px rgba(0, 0, 0, 0.5);
+   float: left;
+   margin-top: 30px;
+    margin-left: 20px;
+	margin-right: 20px;
+	margin-bottom: 10px;
+    border-radius: 10px;
+	background-color:#97d0f2;
+ 
+}
+.Encabezado2 img { 
+	max-width: 745px;
+	height: auto;
+
+box-shadow: 10px 10px 20px 0px rgba(0, 0, 0, 0.5);
+align-items: center; 
+border: 4px solid #3498db;
+}
+
+.Texto2 {
+	flex: 1; 
+	word-wrap: break-word;
+	overflow-wrap: break-word;
+
+padding: 5px;
+padding-right: 20px;
+padding-top: 0.05px;
+font-size: 15px;
+color: #515052;
+font-family: arial;
+ line-height: 0.7;
+ border-radius: 10px;
+ align:center;
+
+}
+
+.Encabezado3 {
+	display: flex;
+  align-items: center;   
+  gap: 20px;    
+
+
+  justify-content: left;  
+  width: 1260px;  
+  height: 300px;
+ margin: 0 auto;
+ padding: 20px;  
+   box-shadow: 10px 10px 20px 0px rgba(0, 0, 0, 0.5);
+   float: left;
+   margin-top: 30px;
+    margin-left: 20px;
+	margin-right: 20px;
+	margin-bottom: 10px;
+    border-radius: 10px;
+	background-color:#97d0f2;
+}
+
+.Encabezado3 img { 
+	max-width: 745px;
+	height: auto;
+
+box-shadow: 10px 10px 20px 0px rgba(0, 0, 0, 0.5);
+align-items: center; 
+border: 4px solid #3498db;
+}
+
+.Texto3 {
+	flex: 1; 
+	word-wrap: break-word;
+	overflow-wrap: break-word;
+
+padding: 5px;
+padding-right: 20px;
+padding-top: 0.05px;
+font-size: 15px;
+color: #515052;
+font-family: arial;
+ line-height: 0.7;
+ border-radius: 10px;
+ align:center;
+
+ 
+
+}
+
+h2 { background-color: #E4F1F6;
+margin: 0 auto;
+display: flex;
+justify-content: center;
+align-items: center;
+padding: 0px;
+text-align: left;
+font-size: 12px;
+border-radius: 10px;
+
+}
+
+.Encabezado1 aside {
+    flex: 1;
+    background: #ddd;
+    padding: 20px;
+    margin-left: 0.5px;
+	margin-right: 10px;
+	 line-height: 1;
+	 font-size: 12px;
+	 color: #515052;
+}
+
+
+
+.Encabezado2 aside {
+     flex: 1;
+    background: #ddd;
+    padding: 20px;
+    margin-left: 0.5px;
+	margin-right: 10px;
+	 line-height: 1;
+	  font-size: 12px;
+	  color: #515052;
+}
+
+.Encabezado3 aside {
+     flex: 1;
+    background: #ddd;
+    padding: 20px;
+     margin-left: 0.5px;
+	margin-right: 10px;
+	 line-height: 1;
+	  font-size: 12px;
+	  color: #515052;
+}
+
+footer {
+	display: flex;
+  align-items: center;   
+  gap: 20px;    
+
+
+  justify-content: left;  
+  width: 1260px;  
+  height: 100px;
+ margin: 0 auto;
+ padding: 20px;  
+   box-shadow: 10px 10px 20px 0px rgba(0, 0, 0, 0.5);
+   float: left;
+   margin-top: 30px;
+    margin-left: 20px;
+	margin-right: 20px;
+	margin-bottom: 10px;
+    border-radius: 10px;
+	background-color:#E4F1F6;
+}
+
+
+
+
+
+
